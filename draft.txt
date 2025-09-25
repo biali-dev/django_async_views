@@ -1,1 +1,0 @@
-crie um novo projeto utilizando como base o projeto Django Async Views, crie uma view assíncrona com o um contador de tempo 
